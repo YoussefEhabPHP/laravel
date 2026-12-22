@@ -11,7 +11,20 @@ class Productscontroller extends Controller
      */
     public function index()
     {
-        return response()->json(['message' => 'Hello from productscontroller index method!']);
+         $products = [
+            [
+                'id' => 1,
+                'name' => 'Laptop',
+                'price' => 25000
+            ],
+            [
+                'id' => 2,
+                'name' => 'Phone',
+                'price' => 15000
+            ]
+        ];
+
+        return response()->json($products); // i typed this code to return all products in json format when you send get method to this index method in postman
     }
 
     /**
@@ -27,10 +40,13 @@ class Productscontroller extends Controller
      */
     public function show(string $id) // 127.0.0.1/api/products/1
     {
-        return response()->json([
+        $product = [
             'id' => $id,
-            'message' => "Hello from productscontroller show method! ID: $id"
-        ]);
+            'name' => 'Laptop',
+            'price' => 25000
+        ];
+
+        return response()->json($product); // in postman get method send data to this show method and return response
     }
     
     /**
