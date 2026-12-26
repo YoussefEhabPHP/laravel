@@ -2,9 +2,10 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
-use App\Http\Controllers\Employeecontroller;
+use App\Http\Controllers\EmployeeController;
 use App\Http\Controllers\OrderController;
-use App\Http\Controllers\Productscontroller;    
+use App\Http\Controllers\ProductsController;
+use App\Http\Controllers\PostController; 
 
 Route::get('/user', function (Request $request) {
     return $request->user();
@@ -16,8 +17,7 @@ Route::get('/user', function (Request $request) {
 Route::apiResource('employees', Employeecontroller::class);
 Route::apiResource('orders', OrderController::class);
 Route::apiResource('products', Productscontroller::class);
-
-
+Route::apiResource('posts', PostController::class);
 
 // Additional routes for products------------------------------- this not want use app
 // GET
