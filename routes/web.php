@@ -12,9 +12,10 @@ Route::get('employees', [EmployeeController::class, 'index']);
 Route::view('employees', 'employeepage'); 
 Route::get('employees/{id}', [EmployeeController::class, 'show']);*/
 
+Route::apiResource('/employees',EmployeeController::class);
 //Route::get('/models', [InitController::class, 'allModels']);
 //Route::get('/models', [InitController::class, 'allModels'])->name('init.allModels');
-Route::apiResource('/products', ProductsController::class);
+//Route::apiResource('/products', ProductsController::class);
 //Route::get('/products', [ProductsController::class, 'index']);
 
 // Web page routes

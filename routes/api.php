@@ -16,7 +16,7 @@ Route::get('/user', function (Request $request) {
 //TO SEE ALL PRODUCTS IN POSTMAN USE THIS URL: http://127.0.0.1:8000/api/products
 Route::apiResource('employees', Employeecontroller::class);
 Route::apiResource('orders', OrderController::class);
-Route::apiResource('products', Productscontroller::class);
+//Route::apiResource('products', Productscontroller::class);
 Route::apiResource('posts', PostController::class);
 
 // Additional routes for products------------------------------- this not want use app
